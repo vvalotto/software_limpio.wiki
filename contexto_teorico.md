@@ -25,12 +25,13 @@ Los **seis principios universales** del diseño de software, anteriores a la ori
 | Separación de Concerns | Dijkstra 1974 | [Separación de Aspectos](05_separacion_concerns)            |
 | Abstracción | Liskov 1974 | [Abtracción](06_abstraccion)                   |
 
-### [Marco Filosófico](marco_filosofico/README.md)
+### [Marco Filosófico](marco_filosofico)
 
 El **"por qué"** detrás de las decisiones técnicas:
 
-- [Las Cuatro Virtudes](marco_filosofico/cuatro_virtudes.md) - Pasión, Paciencia, Perseverancia, Profesionalismo
-- [Antifragilidad](marco_filosofico/antifragilidad.md) - Crecer con la disrupción
+- [Las Cuatro Virtudes](cuatro_virtudes) - Pasión, Paciencia, Perseverancia, Profesionalismo
+- [Antifragilidad](antifragilidad) - Crecer con la disrupción
+- [Sistemas Complejos](sistemas_complejos)
 
 ### [La Trilogía Limpia](trilogia_limpia/README.md)
 
