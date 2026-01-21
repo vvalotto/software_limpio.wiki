@@ -1,3 +1,3 @@
 # Bienvenidos a la Wiki de Software Limpio!
 
-[[Fundamentos]]
+[Contexto Teórico](contexto_teorico)
