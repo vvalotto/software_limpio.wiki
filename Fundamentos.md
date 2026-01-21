@@ -1,6 +1,0 @@
-## [Modularidad](01_modularidad)
-## [Ocultamiento de Información](02_ocultamiento_informacion)
-## [Cohesión](03_cohesion)
-## [Acoplamiento](04_acoplamiento)
-## [Separación de aspectos](05_separacion_concerns)
-## [Abstracción](06_abstraccion)
