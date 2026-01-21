@@ -12,18 +12,18 @@ Esta sección documenta los **fundamentos teóricos** del proyecto Software Limp
 
 ## Estructura de Contenidos
 
-### [Fundamentos](fundamentos/README.md)
+### [Fundamentos](fundamentos)
 
 Los **seis principios universales** del diseño de software, anteriores a la orientación a objetos:
 
-| Principio | Origen | Archivo |
-|-----------|--------|---------|
-| Modularidad | Parnas 1972 | [01_modularidad.md](fundamentos/01_modularidad.md) |
-| Ocultamiento de Información | Parnas 1972 | [02_ocultamiento_informacion.md](fundamentos/02_ocultamiento_informacion.md) |
-| Cohesión | Constantine 1968 | [03_cohesion.md](fundamentos/03_cohesion.md) |
-| Acoplamiento | Constantine 1968 | [04_acoplamiento.md](fundamentos/04_acoplamiento.md) |
-| Separación de Concerns | Dijkstra 1974 | [05_separacion_concerns.md](fundamentos/05_separacion_concerns.md) |
-| Abstracción | Liskov 1974 | [06_abstraccion.md](fundamentos/06_abstraccion.md) |
+| Principio | Origen | Archivo                                                     |
+|-----------|--------|-------------------------------------------------------------|
+| Modularidad | Parnas 1972 | [Modularidad](01_modularidad)                               |
+| Ocultamiento de Información | Parnas 1972 | [Ocultamiento de la Información](02_ocultamiento_informacion) |
+| Cohesión | Constantine 1968 | [Cohesión](03_cohesion)                                     |
+| Acoplamiento | Constantine 1968 | [Acoplamiento](04_acoplamiento)                             |
+| Separación de Concerns | Dijkstra 1974 | [Separación de Aspectos](05_separacion_concerns)            |
+| Abstracción | Liskov 1974 | [Abtracción](06_abstraccion)                   |
 
 ### [Marco Filosófico](marco_filosofico/README.md)
 
