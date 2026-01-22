@@ -188,4 +188,4 @@ Mañana cambiamos de Stripe a MercadoPago. El servicio no se entera.
 
 ---
 
-[← Volver a Fundamentos](README.md)
+[← Volver a Fundamentos](Fundamentos.md)

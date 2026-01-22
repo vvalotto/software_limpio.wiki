@@ -295,4 +295,4 @@ La elección es tuya.
 
 ---
 
-[← Volver a Marco Filosófico](README.md)
+[← Volver a Marco Filosófico](marco_filosofico)

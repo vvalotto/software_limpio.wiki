@@ -33,29 +33,30 @@ El **"por qué"** detrás de las decisiones técnicas:
 - [Antifragilidad](antifragilidad) - Crecer con la disrupción
 - [Sistemas Complejos](sistemas_complejos)
 
-### [La Trilogía Limpia](trilogia_limpia/README.md)
+### [La Trilogía Limpia](trilogia_limpia)
 
 La estructura de niveles del software de calidad:
 
-- [Código Limpio](trilogia_limpia/codigo_limpio.md) - Nivel micro (funciones, nombres, estilo)
-- [Diseño Limpio](trilogia_limpia/diseno_limpio.md) - Nivel medio (módulos, cohesión, acoplamiento)
-- [Arquitectura Limpia](trilogia_limpia/arquitectura_limpia.md) - Nivel macro (componentes, capas, dependencias)
+- [Código Limpio](codigo_limpio) - Nivel micro (funciones, nombres, estilo)
+- [Diseño Limpio](diseno_limpio) - Nivel medio (módulos, cohesión, acoplamiento)
+- [Arquitectura Limpia](arquitectura_limpia)
+- ) - Nivel macro (componentes, capas, dependencias)
 
-### [El Nuevo Paradigma](nuevo_paradigma/README.md)
+### [El Nuevo Paradigma](nuevo_paradigma)
 
 El cambio de era y el rol del profesional:
 
-- [El Rol Profesional](nuevo_paradigma/rol_profesional.md) - Dirigir, evaluar, refinar, decidir
-- [El Triángulo de Competencias](nuevo_paradigma/triangulo_competencias.md) - Principios + Métricas + IA
+- [El Rol Profesional](rol_profesional.md) - Dirigir, evaluar, refinar, decidir
+- [El Triángulo de Competencias](triangulo_competencias.md) - Principios + Métricas + IA
 
 ---
 
 ## Cómo Navegar
 
-1. **Si buscás los fundamentos técnicos** → Empezá por [Fundamentos](fundamentos/README.md)
-2. **Si buscás el marco conceptual** → Empezá por [Marco Filosófico](marco_filosofico/README.md)
-3. **Si buscás entender la trilogía** → Empezá por [Trilogía Limpia](trilogia_limpia/README.md)
-4. **Si buscás el contexto de IA** → Empezá por [Nuevo Paradigma](nuevo_paradigma/README.md)
+1. **Si buscás los fundamentos técnicos** → Empezá por [Fundamentos](fundamentos)
+2. **Si buscás el marco conceptual** → Empezá por [Marco Filosófico](marco_filosofico)
+3. **Si buscás entender la trilogía** → Empezá por [Trilogía Limpia](trilogia_limpia)
+4. **Si buscás el contexto de IA** → Empezá por [Nuevo Paradigma](nuevo_paradigma)
 
 ---
 

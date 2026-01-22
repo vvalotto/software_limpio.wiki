@@ -184,4 +184,4 @@ Ahora puedo cambiar el formato (PDF, JSON) sin tocar el cálculo.
 
 ---
 
-[← Volver a Fundamentos](README.md)
+[← Volver a Fundamentos](Fundamentos.md)

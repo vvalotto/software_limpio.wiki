@@ -185,4 +185,4 @@ class Facturador:
 
 ---
 
-[← Volver a Fundamentos](README.md)
+[← Volver a Fundamentos](Fundamentos)

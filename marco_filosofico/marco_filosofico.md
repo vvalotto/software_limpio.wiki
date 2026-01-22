@@ -96,4 +96,4 @@ La IA no es una amenaza a evitar, sino un obstáculo que se convierte en el cami
 
 ---
 
-[← Volver a Teoría](../README.md)
+[← Volver a Home](Home)

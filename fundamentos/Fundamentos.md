@@ -103,4 +103,4 @@ FUNDAMENTOS (universal, agnóstico)
 
 ---
 
-[← Volver a Teoría](../README.md)
+[← Volver a Home](Home)
