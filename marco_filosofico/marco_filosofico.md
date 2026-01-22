@@ -95,5 +95,4 @@ La IA no es una amenaza a evitar, sino un obstáculo que se convierte en el cami
 5. **Martin, R.C. (2011)**. *The Clean Coder*.
 
 ---
-
-[← Volver a Home](Home)
+[← Volver a Contexto Teórico](contexto_teorico)

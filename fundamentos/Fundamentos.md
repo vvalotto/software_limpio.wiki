@@ -102,5 +102,4 @@ FUNDAMENTOS (universal, agnóstico)
 3. **Dijkstra, E.W. (1974)**. *On the Role of Scientific Thought*. EWD447.
 
 ---
-
-[← Volver a Home](Home)
+[← Volver a Contexto Teórico](contexto_teorico)

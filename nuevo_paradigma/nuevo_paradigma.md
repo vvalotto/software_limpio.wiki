@@ -139,5 +139,4 @@ Mientras el mundo investiga cómo enseñar programación básica con IA, este pr
 - Ozkaya, I. & Schmidt, D. (2024). *Rethinking Software Engineering Education in the AI Era*. CMU SEI.
 
 ---
-
-[← Volver a Home](Home)
+[← Volver a Contexto Teórico](contexto_teorico)
