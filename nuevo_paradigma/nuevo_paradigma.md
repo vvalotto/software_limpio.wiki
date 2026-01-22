@@ -46,18 +46,9 @@ El profesional del siglo XXI no es quien más código produce, sino quien mejor 
 
 La integración de tres ejes que la literatura trata separadamente:
 
-```
-           PRINCIPIOS
-          (qué y por qué)
-               ▲
-              ╱ ╲
-             ╱   ╲
-            ╱     ╲
-           ╱       ╲
-          ╱         ╲
-    MÉTRICAS ◄────► IA
-  (verificación)  (herramienta)
-```
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/ef5bfa95-7e57-452e-99bb-31def548e260" />
+
+
 
 **Flujo de trabajo:**
 1. Comprender el principio
@@ -73,37 +64,19 @@ La integración de tres ejes que la literatura trata separadamente:
 
 ### Modelo Obsolescente
 
-```
-ENFOQUE TRADICIONAL
-───────────────────
-    Aprender a PROGRAMAR
-           ↓
-    Aprender FRAMEWORKS
-           ↓
-    (quizás) Aprender PATRONES
-           ↓
-    Producir código
-```
+<img width="512" height="370" alt="image" src="https://github.com/user-attachments/assets/1eb687d3-13a4-4321-82b5-bb9b6fa35ca4" />
+
+
+
 
 **Problema:** La IA está demoliendo este modelo desde la base.
 
 ### Modelo Propuesto
 
-```
-ENFOQUE ÉTICO
-─────────────
-    Fundamentos FILOSÓFICOS
-    (virtudes, responsabilidad, propósito)
-           ↓
-    Principios de DISEÑO LIMPIO
-    (los 6 fundamentos universales)
-           ↓
-    Verificación con MÉTRICAS
-    (objetividad, umbrales, feedback)
-           ↓
-    IA como HERRAMIENTA
-    (dirigir, evaluar, decidir)
-```
+<img width="512" height="370" alt="image" src="https://github.com/user-attachments/assets/a5b1817e-a07a-47b4-9747-3ed06d8b39da" />
+
+
+
 
 ---
 
