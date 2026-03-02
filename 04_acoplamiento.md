@@ -144,4 +144,4 @@ El gestor no sabe si es email, SMS o paloma mensajera.
 
 ---
 
-[← Volver a Fundamentos](teoria/fundamentos/README)
+[← Volver a Fundamentos](fundamentos)

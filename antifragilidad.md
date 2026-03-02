@@ -168,7 +168,7 @@ La IA te **amplifica**:
 
 ## Los 6 principios fundamentales son antifrágiles
 
-Los principios que documentamos en [Fundamentos](teoria/fundamentos/README) tienen una característica crucial: son **anteriores a la orientación a objetos**.
+Los principios que documentamos en [Fundamentos](fundamentos) tienen una característica crucial: son **anteriores a la orientación a objetos**.
 
 | Principio | Origen | Antigüedad |
 |-----------|--------|------------|
@@ -295,4 +295,4 @@ La elección es tuya.
 
 ---
 
-[← Volver a Marco Filosófico](teoria/marco_filosofico/README)
+[← Volver a Marco Filosófico](marco_filosofico)

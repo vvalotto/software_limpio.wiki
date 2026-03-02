@@ -270,4 +270,4 @@ La IA no reemplaza las virtudes. Las **amplifica**:
 
 ---
 
-[← Volver a Marco Filosófico](teoria/marco_filosofico/README)
+[← Volver a Marco Filosófico](marco_filosofico)

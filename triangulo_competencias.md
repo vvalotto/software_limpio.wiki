@@ -391,4 +391,4 @@ Un profesional que:
 
 ---
 
-[← Volver a Nuevo Paradigma](teoria/nuevo_paradigma/README)
+[← Volver a Nuevo Paradigma](nuevo_paradigma)

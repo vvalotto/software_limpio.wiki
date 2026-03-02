@@ -5,16 +5,16 @@ Tres agentes, tres niveles, un pipeline continuo.
 
 | Agente | Nivel | Cuándo usar |
 |---|---|---|
-| [CodeGuard](guias/codeguard) | Código | Pre-commit (< 5s) |
-| [DesignReviewer](guias/designreviewer) | Diseño | Pull Request (2-5 min) |
-| [ArchitectAnalyst](guias/architectanalyst) | Arquitectura | Fin de sprint (10-30 min) |
+| [CodeGuard](codeguard) | Código | Pre-commit (< 5s) |
+| [DesignReviewer](designreviewer) | Diseño | Pull Request (2-5 min) |
+| [ArchitectAnalyst](architectanalyst) | Arquitectura | Fin de sprint (10-30 min) |
 
 ## Secciones
 
-- [Guías de Usuario](guias/README) — Instalación, uso y configuración de los tres agentes
-- [Especificación Técnica](agentes/README) — Arquitectura interna y decisiones de diseño
-- [Teoría](teoria/README) — Fundamentos, principios y marco conceptual
-- [Métricas](metricas/README) — Catálogo completo con umbrales y herramientas
+- [Guías de Usuario](guias) — Instalación, uso y configuración de los tres agentes
+- [Especificación Técnica](agentes) — Arquitectura interna y decisiones de diseño
+- [Teoría](teoria) — Fundamentos, principios y marco conceptual
+- [Métricas](metricas) — Catálogo completo con umbrales y herramientas
 
 ---
 

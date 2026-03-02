@@ -3,7 +3,7 @@
 > Cómo incorporar DesignReviewer en el flujo de PRs de proyectos existentes y nuevos
 
 Esta guía cubre los dos escenarios más comunes de adopción. Para referencia completa de
-todas las opciones, ver la [Guía de Usuario](guias/designreviewer).
+todas las opciones, ver la [Guía de Usuario](designreviewer).
 
 ---
 
@@ -256,4 +256,4 @@ exclude_patterns = [
 
 ---
 
-*Para más detalles: [Guía de Usuario Completa](guias/designreviewer)*
+*Para más detalles: [Guía de Usuario Completa](designreviewer)*

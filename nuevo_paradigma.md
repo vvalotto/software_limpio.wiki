@@ -26,7 +26,7 @@ El tiempo ahorrado por IA se absorbe en tareas de bajo valor si no hay formació
 
 ## Contenidos
 
-### [El Rol Profesional](teoria/nuevo_paradigma/rol_profesional)
+### [El Rol Profesional](rol_profesional)
 
 El profesional del siglo XXI no es quien más código produce, sino quien mejor comprende:
 - Qué debe construirse
@@ -42,7 +42,7 @@ El profesional del siglo XXI no es quien más código produce, sino quien mejor 
 | **Refinar** | Iterar usando las métricas como feedback |
 | **Decidir** | Tomar decisiones de diseño y asumir responsabilidad |
 
-### [El Triángulo de Competencias](teoria/nuevo_paradigma/triangulo_competencias)
+### [El Triángulo de Competencias](triangulo_competencias)
 
 La integración de tres ejes que la literatura trata separadamente:
 
@@ -140,4 +140,4 @@ Mientras el mundo investiga cómo enseñar programación básica con IA, este pr
 
 ---
 
-[← Volver a Teoría](teoria/README)
+[← Volver a Teoría](teoria)

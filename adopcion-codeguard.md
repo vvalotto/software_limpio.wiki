@@ -3,7 +3,7 @@
 > Cómo incorporar CodeGuard en proyectos existentes y nuevos
 
 Esta guía cubre los dos escenarios más comunes de adopción. Para referencia completa de
-todas las opciones, ver la [Guía de Usuario](guias/codeguard).
+todas las opciones, ver la [Guía de Usuario](codeguard).
 
 ---
 
@@ -292,4 +292,4 @@ codeguard src/ --format json > out.json
 
 ---
 
-*Para más detalles: [Guía de Usuario Completa](guias/codeguard)*
+*Para más detalles: [Guía de Usuario Completa](codeguard)*

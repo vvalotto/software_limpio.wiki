@@ -449,6 +449,6 @@ Si un analyzer lanza una excepción inesperada, el orquestador lo registra como 
 
 ## Ver también
 
-- [Guía de CodeGuard](guias/codeguard) — análisis pre-commit
-- [Especificación de Agentes](agentes/especificacion_agentes_calidad) — diseño del sistema
-- [Métricas de Diseño](metricas/metricas_diseno) — catálogo completo de métricas
+- [Guía de CodeGuard](codeguard) — análisis pre-commit
+- [Especificación de Agentes](especificacion_agentes_calidad) — diseño del sistema
+- [Métricas de Diseño](metricas_diseno) — catálogo completo de métricas

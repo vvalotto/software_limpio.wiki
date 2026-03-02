@@ -561,4 +561,4 @@ La arquitectura no es estática. Evoluciona. Pero con reglas:
 
 ---
 
-[← Volver a Trilogía Limpia](teoria/trilogia_limpia/README)
+[← Volver a Trilogía Limpia](trilogia_limpia)

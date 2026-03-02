@@ -147,4 +147,4 @@ Si cambia el formato de entrada (JSON a XML), solo cambia `parser.py`. El resto 
 
 ---
 
-[← Volver a Fundamentos](teoria/fundamentos/README)
+[← Volver a Fundamentos](fundamentos)

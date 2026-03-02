@@ -422,4 +422,4 @@ Las virtudes no te dan control. Te dan **influencia sostenida** sobre la direcci
 
 ---
 
-[← Volver a Marco Filosófico](teoria/marco_filosofico/README)
+[← Volver a Marco Filosófico](marco_filosofico)

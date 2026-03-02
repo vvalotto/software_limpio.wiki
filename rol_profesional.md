@@ -319,4 +319,4 @@ La IA es una herramienta. Vos sos el profesional. La responsabilidad no se deleg
 
 ---
 
-[← Volver a Nuevo Paradigma](teoria/nuevo_paradigma/README)
+[← Volver a Nuevo Paradigma](nuevo_paradigma)

@@ -428,4 +428,4 @@ if user.age > LEGAL_AGE:
 
 ---
 
-[← Volver a Trilogía Limpia](teoria/trilogia_limpia/README)
+[← Volver a Trilogía Limpia](trilogia_limpia)

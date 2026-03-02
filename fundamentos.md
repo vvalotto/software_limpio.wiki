@@ -27,37 +27,37 @@ Estos principios son **agnósticos al paradigma**. Preceden a la orientación a 
 
 ## Los Principios
 
-### 1. [Modularidad](teoria/fundamentos/01_modularidad)
+### 1. [Modularidad](01_modularidad)
 
 **Pregunta guía:** *¿Cómo dividir el sistema en partes manejables?*
 
 Dividir un sistema en partes independientes que se pueden desarrollar, probar y modificar por separado.
 
-### 2. [Ocultamiento de Información](teoria/fundamentos/02_ocultamiento_informacion)
+### 2. [Ocultamiento de Información](02_ocultamiento_informacion)
 
 **Pregunta guía:** *¿Qué exponer y qué esconder de cada módulo?*
 
 Cada módulo oculta sus decisiones internas y expone solo lo necesario para usarlo.
 
-### 3. [Cohesión](teoria/fundamentos/03_cohesion)
+### 3. [Cohesión](03_cohesion)
 
 **Pregunta guía:** *¿Qué tan enfocado está cada módulo en una responsabilidad?*
 
 Los elementos dentro de un módulo deben estar relacionados entre sí y trabajar hacia un propósito común.
 
-### 4. [Acoplamiento](teoria/fundamentos/04_acoplamiento)
+### 4. [Acoplamiento](04_acoplamiento)
 
 **Pregunta guía:** *¿Qué tan independientes son los módulos entre sí?*
 
 El grado en que un módulo depende de otros. Bajo acoplamiento permite cambiar, probar y reusar módulos de forma independiente.
 
-### 5. [Separación de Concerns](teoria/fundamentos/05_separacion_concerns)
+### 5. [Separación de Concerns](05_separacion_concerns)
 
 **Pregunta guía:** *¿Cada módulo aborda un solo aspecto del problema?*
 
 Dividir un programa de modo que cada parte aborde una preocupación (concern) distinta.
 
-### 6. [Abstracción](teoria/fundamentos/06_abstraccion)
+### 6. [Abstracción](06_abstraccion)
 
 **Pregunta guía:** *¿Se separa el qué (comportamiento) del cómo (implementación)?*
 
@@ -103,4 +103,4 @@ FUNDAMENTOS (universal, agnóstico)
 
 ---
 
-[← Volver a Teoría](teoria/README)
+[← Volver a Teoría](teoria)

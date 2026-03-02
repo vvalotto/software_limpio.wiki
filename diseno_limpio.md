@@ -481,4 +481,4 @@ Legible                Modificable              Sostenible
 
 ---
 
-[← Volver a Trilogía Limpia](teoria/trilogia_limpia/README)
+[← Volver a Trilogía Limpia](trilogia_limpia)

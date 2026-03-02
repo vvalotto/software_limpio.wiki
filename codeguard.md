@@ -935,8 +935,8 @@ No se requiere modificar `agent.py` u `orchestrator.py`.
 
 ### Documentación Técnica
 
-- [Arquitectura Modular](agentes/arquitectura_modular)
-- [Especificación Completa](agentes/especificacion_agentes_calidad)
+- [Arquitectura Modular](arquitectura_modular)
+- [Especificación Completa](especificacion_agentes_calidad)
 
 ---
 
@@ -944,16 +944,16 @@ No se requiere modificar `agent.py` u `orchestrator.py`.
 
 Una vez que domines CodeGuard, explorá los otros agentes:
 
-- **DesignReviewer** - Análisis profundo de diseño para PRs → [guia](guias/designreviewer)
-- **ArchitectAnalyst** - Tendencias de arquitectura a largo plazo → [guia](guias/architectanalyst)
+- **DesignReviewer** - Análisis profundo de diseño para PRs → [guia](designreviewer)
+- **ArchitectAnalyst** - Tendencias de arquitectura a largo plazo → [guia](architectanalyst)
 
 ---
 
 ## Recursos Adicionales
 
-- [Especificación Técnica de CodeGuard](agentes/especificacion_agentes_calidad#agente-de-código---codeguard)
-- [Catálogo de Métricas de Código](metricas/metricas_codigo)
-- [Principios de Código Limpio](teoria/trilogia_limpia/codigo_limpio)
+- [Especificación Técnica de CodeGuard](especificacion_agentes_calidad#agente-de-código---codeguard)
+- [Catálogo de Métricas de Código](metricas_codigo)
+- [Principios de Código Limpio](codigo_limpio)
 - [Configuración de Ejemplo](https://github.com/vvalotto/software_limpio/blob/main/examples/configs/codeguard.yml)
 
 ---
@@ -964,4 +964,4 @@ Una vez que domines CodeGuard, explorá los otros agentes:
 
 ---
 
-[← Volver a Guías](guias/README)
+[← Volver a Guías](guias)

@@ -8,9 +8,9 @@ Guías prácticas para usar los agentes de control de calidad.
 
 | Agente | Guía de Usuario | Guía de Adopción |
 |--------|----------------|-----------------|
-| CodeGuard | [codeguard.md](guias/codeguard) | [adopcion-codeguard.md](guias/adopcion-codeguard) |
-| DesignReviewer | [designreviewer.md](guias/designreviewer) | [adopcion-designreviewer.md](guias/adopcion-designreviewer) |
-| ArchitectAnalyst | [architectanalyst.md](guias/architectanalyst) | [adopcion-architectanalyst.md](guias/adopcion-architectanalyst) |
+| CodeGuard | [codeguard.md](codeguard) | [adopcion-codeguard.md](adopcion-codeguard) |
+| DesignReviewer | [designreviewer.md](designreviewer) | [adopcion-designreviewer.md](adopcion-designreviewer) |
+| ArchitectAnalyst | [architectanalyst.md](architectanalyst) | [adopcion-architectanalyst.md](adopcion-architectanalyst) |
 
 ---
 
@@ -48,10 +48,10 @@ architectanalyst src/
 
 ## Documentación Adicional
 
-- [Especificación Técnica de Agentes](agentes/especificacion_agentes_calidad)
-- [Catálogo de Métricas](metricas/Metricas_Clasificadas)
-- [Teoría de Principios](teoria/fundamentos/README)
+- [Especificación Técnica de Agentes](especificacion_agentes_calidad)
+- [Catálogo de Métricas](Metricas_Clasificadas)
+- [Teoría de Principios](fundamentos)
 
 ---
 
-[← Volver a Documentación](README)
+[← Volver a Documentación](https://github.com/vvalotto/software_limpio/blob/main/docs/README.md)

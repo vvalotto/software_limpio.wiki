@@ -15,7 +15,7 @@ Nuestra relevancia no está en cuánto código producimos, sino en **qué tan bi
 
 ## Contenidos
 
-### [Las Cuatro Virtudes](teoria/marco_filosofico/cuatro_virtudes)
+### [Las Cuatro Virtudes](cuatro_virtudes)
 
 Las cuatro *P* del profesional del software:
 
@@ -26,7 +26,7 @@ Las cuatro *P* del profesional del software:
 | **Perseverancia** | La determinación de seguir el camino correcto |
 | **Profesionalismo** | La responsabilidad de hacer lo correcto cuando nadie mira |
 
-### [Antifragilidad](teoria/marco_filosofico/antifragilidad)
+### [Antifragilidad](antifragilidad)
 
 Basado en las ideas de Nassim Taleb:
 
@@ -36,7 +36,7 @@ Basado en las ideas de Nassim Taleb:
 
 El profesional antifrágil usa la disrupción de la IA para **ascender en valor**, no para quebrarse.
 
-### [Sistemas Complejos](teoria/marco_filosofico/sistemas_complejos)
+### [Sistemas Complejos](sistemas_complejos)
 
 Basado en Donella Meadows (*Thinking in Systems*):
 
@@ -96,4 +96,4 @@ La IA no es una amenaza a evitar, sino un obstáculo que se convierte en el cami
 
 ---
 
-[← Volver a Teoría](teoria/README)
+[← Volver a Teoría](teoria)

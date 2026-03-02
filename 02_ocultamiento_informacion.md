@@ -155,4 +155,4 @@ Mañana cambiamos de proveedor de SMS. El código que usa `Notificador` no se en
 
 ---
 
-[← Volver a Fundamentos](teoria/fundamentos/README)
+[← Volver a Fundamentos](fundamentos)

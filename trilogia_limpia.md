@@ -42,7 +42,7 @@ Este proyecto propone llenar ese vacío.
 
 ## Contenidos
 
-### [Código Limpio](teoria/trilogia_limpia/codigo_limpio)
+### [Código Limpio](codigo_limpio)
 
 El nivel **micro**: la expresión clara de las ideas en código.
 
@@ -54,7 +54,7 @@ El nivel **micro**: la expresión clara de las ideas en código.
 
 **Pregunta ética:** *¿Puede otro humano entender esto?*
 
-### [Diseño Limpio](teoria/trilogia_limpia/diseno_limpio)
+### [Diseño Limpio](diseno_limpio)
 
 El nivel **medio**: la estructura de módulos y sus relaciones.
 
@@ -65,7 +65,7 @@ El nivel **medio**: la estructura de módulos y sus relaciones.
 
 **Pregunta ética:** *¿Puede otro humano modificar esto?*
 
-### [Arquitectura Limpia](teoria/trilogia_limpia/arquitectura_limpia)
+### [Arquitectura Limpia](arquitectura_limpia)
 
 El nivel **macro**: la organización del sistema completo.
 
@@ -115,4 +115,4 @@ Este proyecto articula el **"Diseño Limpio"** como concepto independiente:
 
 ---
 
-[← Volver a Teoría](teoria/README)
+[← Volver a Teoría](teoria)

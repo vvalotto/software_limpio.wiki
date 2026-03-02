@@ -52,7 +52,7 @@ Cómo verificarlo objetivamente.
 
 ---
 
-[← Volver](teoria/README)
+[← Volver](teoria)
 ```
 
 ---
@@ -98,7 +98,7 @@ Qué pasa cuando se viola.
 
 ---
 
-[← Volver a Fundamentos](teoria/README)
+[← Volver a Fundamentos](teoria)
 ```
 
 ---

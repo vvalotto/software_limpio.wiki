@@ -3,7 +3,7 @@
 > Cómo incorporar ArchitectAnalyst en el ritmo de sprints de proyectos existentes y nuevos
 
 Esta guía cubre los dos escenarios más comunes de adopción. Para referencia completa de
-todas las opciones, ver la [Guía de Usuario](guias/architectanalyst).
+todas las opciones, ver la [Guía de Usuario](architectanalyst).
 
 ---
 
@@ -323,4 +323,4 @@ infrastructure = ["application", "domain"]
 
 ---
 
-*Para más detalles: [Guía de Usuario Completa](guias/architectanalyst)*
+*Para más detalles: [Guía de Usuario Completa](architectanalyst)*
